@@ -4,11 +4,11 @@
   "avatar": "https://avatars.githubusercontent.com/u/78349683?v=4",
   "htmlUrl": "https://github.com/hrmcngs",
   "metrics": {
-    "commits": 2730,
-    "prs": 331,
-    "issues": 27,
+    "commits": 2742,
+    "prs": 335,
+    "issues": 29,
     "reviews": 1,
-    "involved": 337,
+    "involved": 341,
     "repos": 28
   },
   "langs": [
@@ -18,7 +18,7 @@
     ],
     [
       "JavaScript",
-      3147946
+      3158252
     ],
     [
       "mcfunction",
@@ -103,41 +103,6 @@
   ],
   "contrib": {
     "days": [
-      {
-        "date": "2025-11-23",
-        "count": 1,
-        "level": 1
-      },
-      {
-        "date": "2025-11-24",
-        "count": 1,
-        "level": 1
-      },
-      {
-        "date": "2025-11-25",
-        "count": 1,
-        "level": 1
-      },
-      {
-        "date": "2025-11-26",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-27",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-28",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-29",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-11-30",
         "count": 0,
@@ -1957,11 +1922,16 @@
         "date": "2026-11-28",
         "count": 42,
         "level": 2
+      },
+      {
+        "date": "2026-11-29",
+        "count": 18,
+        "level": 1
       }
     ],
-    "total": 5021
+    "total": 5039
   },
   "season": "autumn",
   "weather": "clear",
-  "generatedAt": "2026-11-28T19:10:17.437Z"
+  "generatedAt": "2026-11-29T04:00:25.389Z"
 }
